@@ -32,18 +32,18 @@ Las siguientes imágenes se generan automáticamente en la carpeta `/plots`:
 
 ## 📌 Distribución del valor medio de la vivienda
 
-![Distribución del target](/content/plots/hist_target.png)
+![Distribución del target](/plots/hist_target.png)
 
 ---
 
 ## 📌 Matriz de correlación
 
-![Matriz de correlación](/content/plots/correlation_matrix.png)
+![Matriz de correlación](/plots/correlation_matrix.png)
 
 ---
 
 ## 📌 Predicción vs Valor Real
 
-![Predicción vs Real](/content/plots/pred_vs_real.png)
+![Predicción vs Real](/plots/pred_vs_real.png)
 
 ---
